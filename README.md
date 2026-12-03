@@ -8,11 +8,11 @@ colours, fonts, tracker palettes, Nuxt UI configuration, icons, logo and brand f
 ```ts
 // nuxt.config.ts
 export default defineNuxtConfig({
-  extends: [[process.env.GRIDLO_DESIGN || 'github:gridlo-app/design#v1.0.0', { install: true }]]
+  extends: [[process.env.GRIDLO_DESIGN || 'github:gridlo-app/design#main', { install: true }]]
 })
 ```
 
-Always pin a tag. For local work set `GRIDLO_DESIGN=../design` to use a checkout next to the project.
+Early stage: projects follow the `main` branch (tags come later). For local work set `GRIDLO_DESIGN=../design` to use a checkout next to the project.
 
 ## What is inside
 
@@ -41,4 +41,4 @@ pnpm typecheck
 
 ## Release
 
-A change here = commit, new tag (`vX.Y.Z`), then bump the tag in `app` and `web`.
+For now a push to `main` is the release: `app` and `web` pick it up on their next build.
