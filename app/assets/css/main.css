@@ -1,0 +1,89 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+/* Tracker palettes are injected separately (plugins/palettes.ts); only the UI colours change with the mode. */
+:root {
+  --hd-bg: #ffffff;
+  --hd-text: #1f2328;
+  --hd-muted: #59636e;
+  --hd-line: #d0d7de;
+  --hd-panel: #fafbfc;
+  --hd-panel-line: #eaeef2;
+  --hd-btn-line: #c3cbd4;
+  --hd-future-num: #8c959f;
+  --hd-chip: #eef1f4;
+  --hd-empty: #ebedf0;
+  --hd-selected: #1f2328;
+  --hd-today: #59636e;
+  --hd-off: #d8dee4;
+  --ui-bg: var(--hd-bg);
+}
+
+/*
+ * Nuxt UI accents follow the text colour instead of its default green: solid buttons, checked switches, radios,
+ * progress bars and focus rings are dark in light mode and white in dark mode; unchecked switches use the "off" grey.
+ * Unlayered, so it wins over Nuxt UI's @layer theme.
+ */
+:root {
+  --ui-primary: var(--hd-text);
+  --ui-text-inverted: var(--hd-bg);
+  --ui-bg-inverted: var(--hd-text);
+  --ui-bg-accented: var(--hd-off);
+}
+
+.dark {
+  --hd-bg: #0e1013;
+  --hd-text: #e8eaed;
+  --hd-muted: #9aa3ae;
+  --hd-line: #2c323c;
+  --hd-panel: #15181d;
+  --hd-panel-line: #232831;
+  --hd-btn-line: #3a414c;
+  --hd-future-num: #4a525e;
+  --hd-chip: #1f242c;
+  --hd-empty: #1f242c;
+  --hd-selected: #ffffff;
+  --hd-today: #9aa3ae;
+  --hd-off: #2c323c;
+  --ui-bg: var(--hd-bg);
+}
+
+@theme inline {
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-display: 'Space Grotesk', sans-serif;
+
+  --color-page: var(--hd-bg);
+  --color-fg: var(--hd-text);
+  --color-fg-muted: var(--hd-muted);
+  --color-line: var(--hd-line);
+  --color-panel: var(--hd-panel);
+  --color-panel-line: var(--hd-panel-line);
+  --color-btn-line: var(--hd-btn-line);
+  --color-future-num: var(--hd-future-num);
+  --color-chip: var(--hd-chip);
+  --color-empty: var(--hd-empty);
+  --color-selected: var(--hd-selected);
+  --color-today: var(--hd-today);
+  --color-off: var(--hd-off);
+}
+
+@theme static {
+  --color-green-50: #EFFDF5;
+  --color-green-100: #D9FBE8;
+  --color-green-200: #B3F5D1;
+  --color-green-300: #75EDAE;
+  --color-green-400: #00DC82;
+  --color-green-500: #00C16A;
+  --color-green-600: #00A155;
+  --color-green-700: #007F45;
+  --color-green-800: #016538;
+  --color-green-900: #0A5331;
+  --color-green-950: #052E16;
+}
+
+html, body { background: var(--hd-bg); }
+
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar { display: none; }
+}
