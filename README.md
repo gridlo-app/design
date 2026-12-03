@@ -1,6 +1,6 @@
-# Gridlo design system
+# gridlo.app design system
 
-A [Nuxt Layer](https://nuxt.com/docs/guide/going-further/layers) shared by the Gridlo app and the gridlo.app site:
+A [Nuxt Layer](https://nuxt.com/docs/guide/going-further/layers) shared by the App and the gridlo.app site:
 colours, fonts, tracker palettes, Nuxt UI configuration, icons, logo and brand files are defined here once.
 
 ## Use
