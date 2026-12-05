@@ -18,6 +18,10 @@ const colorMode = useColorMode()
       </header>
 
       <section class="flex items-end gap-6">
+        <GridloLogo
+          :size="72"
+          stacked
+        />
         <GridloMark :size="16" />
         <GridloMark :size="32" />
         <GridloMark :size="64" />

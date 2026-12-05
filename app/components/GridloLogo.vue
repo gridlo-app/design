@@ -1,17 +1,24 @@
 <script setup lang="ts">
-withDefaults(defineProps<{
+const props = withDefaults(defineProps<{
   size?: number
   palette?: PaletteId
+  stacked?: boolean
 }>(), {
   size: 24,
-  palette: 'green'
+  palette: 'green',
+  stacked: false
 })
+
+// Stacked: the mark over the word, as on the launch screen (mark 72, gap 12, word 30).
+const layout = computed(() => props.stacked
+  ? { flexDirection: 'column' as const, gap: `${props.size / 6}px`, fontSize: `${props.size * 5 / 12}px` }
+  : { gap: `${props.size * 0.4}px`, fontSize: `${props.size}px` })
 </script>
 
 <template>
   <span
     class="inline-flex items-center font-display font-bold tracking-tight text-fg"
-    :style="{ gap: `${size * 0.4}px`, fontSize: `${size}px`, lineHeight: 1 }"
+    :style="{ ...layout, lineHeight: 1 }"
   >
     <GridloMark
       :size="size"
