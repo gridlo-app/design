@@ -34,7 +34,7 @@ Explicit imports use the `#design` alias, e.g. `import type { PaletteId } from '
 
 ```sh
 pnpm install
-pnpm dev          # playground: http://localhost:3000
+pnpm dev
 pnpm lint
 pnpm typecheck
 ```
